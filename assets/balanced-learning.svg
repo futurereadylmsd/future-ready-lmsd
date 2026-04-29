@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 720" role="img" aria-labelledby="title desc">
+  <title id="title">Balanced classroom learning</title>
+  <desc id="desc">An illustration showing books, handwriting, a teacher-guided laptop, and student learning materials arranged together.</desc>
+  <defs>
+    <linearGradient id="desk" x1="100" x2="820" y1="570" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e7eef2"/>
+      <stop offset="1" stop-color="#f6f1e6"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#17202a" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="920" height="720" rx="42" fill="#fbfaf7"/>
+  <circle cx="162" cy="140" r="64" fill="#eaf3f7"/>
+  <circle cx="760" cy="130" r="46" fill="#edf5ef"/>
+  <circle cx="740" cy="545" r="72" fill="#f6ead2"/>
+  <path d="M126 579c74-67 166-100 276-100h116c109 0 201 33 276 100v54H126v-54z" fill="url(#desk)"/>
+  <g filter="url(#shadow)">
+    <rect x="268" y="232" width="384" height="252" rx="24" fill="#ffffff" stroke="#d9e1e7" stroke-width="5"/>
+    <rect x="299" y="270" width="322" height="177" rx="12" fill="#245f87"/>
+    <rect x="328" y="303" width="118" height="18" rx="9" fill="#f7fbfd" opacity=".95"/>
+    <rect x="328" y="337" width="248" height="12" rx="6" fill="#cfe5ee"/>
+    <rect x="328" y="365" width="211" height="12" rx="6" fill="#cfe5ee"/>
+    <rect x="328" y="393" width="148" height="12" rx="6" fill="#cfe5ee"/>
+    <circle cx="557" cy="326" r="29" fill="#d6a94b"/>
+    <path d="M528 411c25-37 57-37 82 0" fill="none" stroke="#f7fbfd" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M144 404h174c22 0 40 18 40 40v116H185c-23 0-41-18-41-41V404z" fill="#ffffff" stroke="#d9e1e7" stroke-width="5"/>
+    <path d="M186 438h130M186 470h104M186 502h122" stroke="#506071" stroke-width="12" stroke-linecap="round" opacity=".5"/>
+    <path d="M155 397c38-24 78-24 121 0v149c-43-22-83-22-121 0V397z" fill="#3f7b63"/>
+    <path d="M180 424c22-9 45-8 70 2M180 455c22-9 45-8 70 2M180 486c22-9 45-8 70 2" stroke="#edf5ef" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="586" y="424" width="160" height="118" rx="14" fill="#ffffff" stroke="#d9e1e7" stroke-width="5"/>
+    <path d="M615 466c30-25 54-25 72 0s38 25 62 0" fill="none" stroke="#b85f62" stroke-width="11" stroke-linecap="round"/>
+    <path d="M615 502h94" stroke="#506071" stroke-width="10" stroke-linecap="round" opacity=".38"/>
+    <path d="M702 395l33 17-82 161-33-17 82-161z" fill="#d6a94b"/>
+    <path d="M735 412l16 8-18 35-16-8 18-35z" fill="#17202a"/>
+  </g>
+  <g>
+    <rect x="387" y="122" width="146" height="70" rx="35" fill="#edf5ef" stroke="#d9e1e7" stroke-width="5"/>
+    <circle cx="425" cy="157" r="15" fill="#3f7b63"/>
+    <path d="M456 157h45" stroke="#3f7b63" stroke-width="12" stroke-linecap="round"/>
+    <path d="M459 122l-8-28M492 126l17-25M424 127l-25-22" stroke="#d6a94b" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M158 248c37-53 90-77 157-71" fill="none" stroke="#245f87" stroke-width="10" stroke-linecap="round"/>
+    <path d="M735 249c-45-47-99-65-163-53" fill="none" stroke="#3f7b63" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="320" cy="179" r="10" fill="#245f87"/>
+    <circle cx="565" cy="198" r="10" fill="#3f7b63"/>
+  </g>
+</svg>
