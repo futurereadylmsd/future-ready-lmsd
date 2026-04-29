@@ -4,7 +4,7 @@ A static advocacy website for Future Ready LMSD, a parent-led group supporting a
 
 The site is designed to be hosted as a simple static site. It includes:
 
-- Elementary-focused advocacy copy
+- Elementary-focused advocacy copy centered on shared parent concerns
 - Research and source links
 - Generated editorial photo assets
 - A Netlify Forms-ready petition form

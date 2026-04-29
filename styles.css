@@ -334,6 +334,12 @@ h3 {
   gap: 16px;
 }
 
+.alignment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
 .principle-grid article {
   padding: 24px;
   background: var(--surface);
@@ -342,7 +348,16 @@ h3 {
   box-shadow: 0 10px 28px rgba(23, 32, 42, 0.05);
 }
 
-.principle-grid p {
+.alignment-grid article {
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(23, 32, 42, 0.05);
+}
+
+.principle-grid p,
+.alignment-grid p {
   margin: 0;
   color: var(--muted);
 }
@@ -675,6 +690,7 @@ h3 {
 @media (max-width: 1080px) {
   .grid.four,
   .standards,
+  .alignment-grid,
   .principle-grid,
   .policy-list,
   .photo-panel {
@@ -711,6 +727,7 @@ h3 {
   .split,
   .source-grid,
   .involved,
+  .alignment-grid,
   .principle-grid,
   .policy-list,
   .photo-panel,
